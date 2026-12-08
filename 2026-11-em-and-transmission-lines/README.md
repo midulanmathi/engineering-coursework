@@ -6,8 +6,11 @@ The Maxwell's equations assignment worked through a lossless plane wave and plot
 
 The earlier EM I work was also numerical: I used a midpoint sum in MATLAB to approximate the electric field from a finite line charge, then added the two point-charge contributions.
 
-## Run a separate check
+## run it
 
-`python3 line_demo.py` uses different line parameters from the assignment. It compares the lossless line equation with a sum of repeated reflections at 151 frequencies, then checks that a matched load has a flat voltage magnitude. The demo uses only the Python standard library.
+- `python3 line_demo.py`: the lossless line equation vs. a sum of repeated reflections at 151 frequencies. the matched load stays flat in magnitude.
+- `python3 tdr_demo.py`: same idea in the time domain. send an ideal step, then work backward from the first echo to the distance and termination. w/ a 1.5 m line, the first echo comes back after 15 ns. `25 Ω` gives a negative step; `100 Ω` gives a positive one. both recover to the expected load. no scope trace here, just the model.
 
-Skills: MATLAB field plots, phasors, transmission-line modelling and oscilloscope measurements.
+try it: change the source impedance, predict whether the first echo moves or only changes amplitude, then rerun. when the load matches, there’s no echo to locate.
+
+skills: MATLAB, phasors, transmission-line modelling and oscilloscope measurements.
