@@ -1,17 +1,22 @@
-# Engineering coursework
+# engineering coursework
 
-I study electrical and biomedical engineering at McMaster. This is a short record of what I built, tested or modelled in class, from first-year CAD and robotics through FPGA logic and biomedical signal processing.
+stuff i built, measured, or modelled while studying electrical + biomedical engineering at McMaster. the original lab work and the newer demos are labelled separately.
 
-If you only open two folders, start with [FPGA logic](2026-10-fpga-logic/) for the bench work and [Biomedical DSP](2026-12-biomedical-dsp/) for a MATLAB demo you can run without any course files.
+## start here
 
-| When | Work | Skills |
+- **hardware:** [FPGA bench notes](2026-10-fpga-logic/) · [run the Verilog sim](2026-10-fpga-logic/demo/)
+- **signals:** [FIR vs. IIR](2026-12-biomedical-dsp/) · [see the filter plots](2026-12-biomedical-dsp/comparison.png)
+- **code:** [Snake in C++](2025-12-snake-cpp/) · [what the list timings showed](2026-07-cpp-data-structures/)
+- **CAD:** [first-yr. ramp design](2024-11-robotics-and-cad/) · [see the Inventor render](2024-11-robotics-and-cad/ramp-concept.png)
+
+## in order
+
+| when | work | what to look for |
 | --- | --- | --- |
-| Nov 2024 | [Robotics and CAD](2024-11-robotics-and-cad/) | Inventor assemblies, sequencing, Python |
-| Dec 2025 | [Snake in C++](2025-12-snake-cpp/) | Copy semantics, player state, terminal UI |
-| Jan–Feb 2026 | [Analog bench work](2026-02-analog-bench/) | Op-amps, hysteresis, oscilloscope measurements |
-| Jul–Aug 2026 | [C++ data structures](2026-07-cpp-data-structures/) | Pointer-based lists, search trees, open addressing, timing |
-| Oct–Nov 2026 | [FPGA logic](2026-10-fpga-logic/) | Verilog, Quartus, MAX 10, board-level debugging |
-| Oct–Nov 2026 | [Electromagnetics and transmission lines](2026-11-em-and-transmission-lines/) | MATLAB, phasors, scope measurements |
-| Dec 2026 | [Biomedical DSP](2026-12-biomedical-dsp/) | MATLAB, FIR/IIR, spectrum analysis |
-
-Measurements are labelled as lab results or simulation. Team work is marked where it applies. The runnable examples are portfolio follow-ups; I’ve left out the original assignment packages, starter files and course datasets.
+| Nov 2024 | [robotics + CAD](2024-11-robotics-and-cad/) | a drawbridge-style ramp and a barcode-driven robot arm |
+| Dec 2025 | [Snake in C++](2025-12-snake-cpp/) | what broke when one food item became a list |
+| Jan–Feb 2026 | [analog bench](2026-02-analog-bench/) | the op-amp said 15.68 V on paper; the bench said 13.47 V |
+| Jul–Aug 2026 | [C++ data structures](2026-07-cpp-data-structures/) | where arrays and linked lists actually diverged |
+| Oct–Nov 2026 | [FPGA logic](2026-10-fpga-logic/) | board measurements, BCD, and a separate Verilog testbench |
+| Oct–Nov 2026 | [fields + transmission lines](2026-11-em-and-transmission-lines/) | a coil on the scope and two ways to model reflections |
+| Dec 2026 | [biomedical DSP](2026-12-biomedical-dsp/) | two filters knocked down 50 Hz; one was order 300, the other order 8 |
