@@ -8,4 +8,8 @@ The trend matters more than those fractions of a millisecond. These were timings
 
 Later labs covered a binary search tree and open-addressed hash tables with linear probing, quadratic probing and double hashing. The timings above are only for the lists.
 
-Skills: C++, pointer manipulation, open addressing, asymptotic analysis and microbenchmarking.
+## run it
+
+[new C++ hash-table benchmark](probing/): at 95% load, linear probing averaged about 75 probes on a miss; double hashing averaged about 11. that's for this fixed workload. it's a probe count, not a runtime claim.
+
+skills: C++, pointer manipulation, open addressing, asymptotic analysis and microbenchmarking.

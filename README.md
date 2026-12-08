@@ -6,7 +6,8 @@ stuff i built, measured, or modelled while studying electrical + biomedical engi
 
 - **hardware:** [FPGA bench notes](2026-10-fpga-logic/) · [run the BCD sim + broken-carry test](2026-10-fpga-logic/bcd/)
 - **signals:** [FIR vs. IIR](2026-12-biomedical-dsp/) · [see the filter plots](2026-12-biomedical-dsp/comparison.png)
-- **code:** [Snake in C++](2025-12-snake-cpp/) · [what the list timings showed](2026-07-cpp-data-structures/)
+- **code:** [Snake in C++](2025-12-snake-cpp/) · [list timings](2026-07-cpp-data-structures/) · [hash-table benchmark](2026-07-cpp-data-structures/probing/)
+- **analog:** [bench measurements](2026-02-analog-bench/) · [run the Schmitt trigger sweep](2026-02-analog-bench/schmitt/)
 - **CAD:** [first-yr. ramp design](2024-11-robotics-and-cad/) · [see the Inventor render](2024-11-robotics-and-cad/ramp-concept.png)
 
 ## in order

@@ -8,4 +8,8 @@ We also tested a Schmitt trigger over four reference-voltage and resistor combin
 
 The results highlight where ideal models were useful and where supply limits, component tolerances, wiring, and measurement precision mattered. These are partner-lab measurements from the submitted reports, not independently repeated results.
 
-**Practiced:** op-amp analysis, resistor selection, waveform measurement, and theory-to-bench comparison.
+## run it
+
+[Schmitt trigger sweep](schmitt/): a separate Python model that switches at different input voltages depending on which rail the output is on. six tests cover the thresholds and state. no new scope measurements.
+
+skills: op-amp analysis, resistor selection, waveform measurement, and checking where the ideal model stops working.
