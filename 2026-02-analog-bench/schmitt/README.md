@@ -1,6 +1,6 @@
 # schmitt trigger bench extension
 
-this agent-built follow-up extends the existing analog project. it is not part of the original project and contains no new bench measurements.
+this is a follow-up model, not part of the original lab. no new bench measurements.
 
 ## run
 

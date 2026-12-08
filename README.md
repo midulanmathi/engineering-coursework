@@ -1,6 +1,6 @@
 # engineering coursework
 
-stuff i built, measured, or modelled while studying electrical + biomedical engineering at McMaster. each folder has the original coursework notes and a separate agent-built follow-up, w/ a run command and an exercise.
+coursework from electrical + biomedical engineering at McMaster. the original lab notes and measurements are separate from the newer demos. each demo has a run command and an exercise.
 
 ## start here
 

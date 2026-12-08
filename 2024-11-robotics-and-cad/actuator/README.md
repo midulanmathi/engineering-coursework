@@ -1,6 +1,6 @@
 # hinged-ramp actuator study
 
-this is a new, standalone agent-built geometry exercise inspired by a first-year individual inventor drawbridge-style ramp project. it is not the original cad, does not reconstruct it, and uses arbitrary toy dimensions only.
+this is a standalone geometry study based on the first-yr. Inventor ramp concept. the model uses example dimensions, not dimensions from the original CAD.
 
 ## model
 

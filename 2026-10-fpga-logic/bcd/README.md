@@ -1,6 +1,6 @@
 # does the checker catch a broken carry?
 
-new simulation follow-up to the FPGA lab, based on ryuk's verification suggestion. the lab used EEPROM as a BCD lookup table; this version uses RTL to count `00` through `59`. it emits a tick every `DIV` **enabled** clock cycles. pausing the count doesn't reset the divider.
+simulation follow-up to the FPGA lab. the lab used EEPROM as a BCD lookup table; this version uses RTL to count `00` through `59`. it emits a tick every `DIV` **enabled** clock cycles. pausing the count doesn't reset the divider.
 
 ```sh
 sh test.sh
