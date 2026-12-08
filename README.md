@@ -4,7 +4,7 @@ stuff i built, measured, or modelled while studying electrical + biomedical engi
 
 ## start here
 
-- **hardware:** [FPGA bench notes](2026-10-fpga-logic/) · [run the Verilog sim](2026-10-fpga-logic/demo/)
+- **hardware:** [FPGA bench notes](2026-10-fpga-logic/) · [run the BCD sim + broken-carry test](2026-10-fpga-logic/bcd/)
 - **signals:** [FIR vs. IIR](2026-12-biomedical-dsp/) · [see the filter plots](2026-12-biomedical-dsp/comparison.png)
 - **code:** [Snake in C++](2025-12-snake-cpp/) · [what the list timings showed](2026-07-cpp-data-structures/)
 - **CAD:** [first-yr. ramp design](2024-11-robotics-and-cad/) · [see the Inventor render](2024-11-robotics-and-cad/ramp-concept.png)

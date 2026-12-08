@@ -6,6 +6,11 @@ Lab 3 covered an XOR lamp controller, a 3-to-8 one-hot decoder, an active-low se
 
 Lab 4 also used a circular shift register and an SST39VF010 EEPROM as a binary-to-BCD lookup table. Six tested addresses produced the expected outputs. In the timing check, the feedback circuit oscillated with a period of 54.7 ns. Half of that, 27.35 ns, estimates the average delay across the two transitions. It isn't a direct measurement of either edge.
 
-The [counter demo](demo/) is a separate up/down design, with 69 passing simulation checks for wrap, hold and reset. The simulation doesn't validate the board timing above.
+## run it
+
+- [up/down counter](demo/): 69 sim checks for wrap, hold and reset.
+- [BCD timer + broken-carry test](bcd/): a new RTL follow-up. the checker passes the good design and catches the intentionally broken one at `09 → 10`.
+
+neither sim validates the board timing above.
 
 Skills: Verilog, Quartus, MAX 10 bring-up, truth-table checks, oscilloscope timing and a self-checking testbench.
