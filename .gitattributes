@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.cpp text linguist-language=C++
+*.hpp text linguist-language=C++
+*.v   text linguist-language=Verilog
+*.sv  text linguist-language=SystemVerilog
+*.m   text linguist-language=MATLAB
